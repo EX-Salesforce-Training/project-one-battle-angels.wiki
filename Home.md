@@ -1,6 +1,6 @@
 Welcome to the project-one-battle-angels wiki!
-Team Members:
-Matt T.
-Sean
-Akeem
-Ivan
+We are the Battle Angels.
+Ivan Pirsl - Team Lead, Ginger Spice
+Akeem Shane - Scrum Master, Baby Spice
+Sean Okunseri - Posh Spice
+Matt Trovillo - Scary Spice
