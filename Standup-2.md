@@ -12,6 +12,7 @@ Figure out Users from Contacts [Sean]  MISSION ASSESSMENT
   
 TODO -  
 Create basic Data Model (Package, etc.) [Akeem] URGENT NEED  
+Kanban Board [Akeem] URGENT NEED  
   
 Create List Views delivered and all in shipping [Matt] MISSION UNDERWAY  
   
