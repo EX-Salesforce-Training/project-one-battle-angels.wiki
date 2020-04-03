@@ -10,5 +10,5 @@ SalesCloud (???)
 
 Pages - 
 FindEditAccountInfo
-MissionControlViewBoard
+MissionViewBoard
 TrackingNumberFlow
