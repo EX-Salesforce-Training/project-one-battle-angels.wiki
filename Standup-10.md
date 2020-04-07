@@ -8,7 +8,7 @@ Email Alert for Missing Package (Matt) {Ivan} MISSION UNDERWAY
 TODO  
 FindEditAccountInfo link on home page (Akeem)  
 Look at community implementations of SalesCloud and ServiceCloud (Sean) {Ivan}  
-Data Visualization (Ivan)  
+Data Visualization (Ivan) {Akeem}  
 Create Dummy Data (Ivan and Matt) {Akeem and Sean}  
   
 Looking ahead  
